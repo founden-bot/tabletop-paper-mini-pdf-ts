@@ -1,0 +1,24 @@
+{
+  "name": "tabletop-paper-mini-pdf-ts",
+  "version": "1.0.0",
+  "description": "Pure TypeScript 1:1 tabletop RPG paper miniature PDF and pop-out VTT token generator (D&D, Pathfinder, Cocofolia, Roll20, Foundry VTT).",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "homepage": "https://almighty.you/image-to-paper-miniature",
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "keywords": [
+    "dnd",
+    "ttrpg",
+    "trpg",
+    "paper-miniatures",
+    "vtt-tokens",
+    "foundry-vtt",
+    "roll20",
+    "cocofolia",
+    "pdf",
+    "typescript"
+  ]
+}
